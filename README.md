@@ -67,6 +67,9 @@ Inspired by [Awesome GIS](https://github.com/sshuair/awesome-gis).
 
 - [XbimWebUI](https://github.com/xBimTeam/XbimWebUI) - Web components for xBIM Toolkit.
 
+- [xeokit SDK](https://github.com/xeokit/xeokit-sdk) & bundled [xeokit BIM Viewer](https://github.com/xeokit/xeokit-bim-viewer) - Engineering-grade, high performance and double precision [WebGL](https://github.com/KhronosGroup/WebGL)-based JavaScript SDK with 3D tiling support for global coordinates for IFC, Lidar Scans, point clouds, dotBIM, etc.
+[![GitHub stars](https://img.shields.io/github/stars/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/stargazers)[![GitHub forks](https://img.shields.io/github/forks/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/network)![GitHub contributors](https://img.shields.io/github/contributors/xeokit/xeokit-sdk)![GitHub last commit](https://img.shields.io/github/last-commit/xeokit/xeokit-sdk)[![GitHub license](https://img.shields.io/github/license/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE)
+
 ---
 
 ## BIM Database
@@ -116,6 +119,8 @@ Inspired by [Awesome GIS](https://github.com/sshuair/awesome-gis).
 ### JavaScript
 
 - [web-ifc-viewer](https://github.com/IFCjs/web-ifc-viewer) - This library is an extension of [web-ifc-three](https://github.com/IFCjs/web-ifc-three), which is the official `IFCLoader` for [THREE.js](https://github.com/mrdoob/three.js/). [![GitHub stars](https://img.shields.io/github/stars/IFCjs/web-ifc-viewer)](https://github.com/IfcOpenShell/IfcOpenShell/stargazers)[![GitHub forks](https://img.shields.io/github/forks/IFCjs/web-ifc-viewer)](https://github.com/IfcOpenShell/IfcOpenShell/network)![GitHub contributors](https://img.shields.io/github/contributors/IFCjs/web-ifc-viewer)![GitHub last commit](https://img.shields.io/github/last-commit/IFCjs/web-ifc-viewer)[![GitHub license](https://img.shields.io/github/license/IFCjs/web-ifc-viewer)](https://github.com/IFCjs/web-ifc-viewer/blob/master/LICENSE)
+- [xeokit SDK](https://github.com/xeokit/xeokit-sdk) & bundled [xeokit BIM Viewer](https://github.com/xeokit/xeokit-bim-viewer) - Engineering-grade, high performance and double precision [WebGL](https://github.com/KhronosGroup/WebGL)-based JavaScript SDK with 3D tiling support for global coordinates for IFC, Lidar Scans, point clouds, dotBIM, etc.
+[![GitHub stars](https://img.shields.io/github/stars/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/stargazers)[![GitHub forks](https://img.shields.io/github/forks/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/network)![GitHub contributors](https://img.shields.io/github/contributors/xeokit/xeokit-sdk)![GitHub last commit](https://img.shields.io/github/last-commit/xeokit/xeokit-sdk)[![GitHub license](https://img.shields.io/github/license/xeokit/xeokit-sdk)](https://github.com/xeokit/xeokit-sdk/blob/master/LICENSE)
 
 ---
 
